@@ -1,18 +1,15 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=Sunabusan&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20%E2%80%A2%20Web%20%E2%80%A2%20Automation&descAlignY=62&descSize=20" alt="Sunabusan Header" />
+<a href="#banner"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=220&section=header&text=Sunabusan&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Systems%20%E2%80%A2%20Web%20%E2%80%A2%20Automation&descAlignY=62&descSize=20" alt="Sunabusan Header" /></a>
 
 <!-- Dynamic Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Backend+Developer;Building+scalable+applications;Designing+APIs+%26+databases;Turning+ideas+into+working+systems;Always+learning%2C+always+building" alt="Typing SVG" />
+<a href="#typing"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Backend+Developer;Building+scalable+applications;Designing+APIs+%26+databases;Turning+ideas+into+working+systems;Always+learning%2C+always+building" alt="Typing SVG" /></a>
 
 <br/><br/>
 
-<table>
-  <tr>
-    <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;ABOUT ME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-  </tr>
-</table>
+<!-- About Me -->
+<a href="#about"><img src="./assets/about.svg" alt="About Me" /></a>
 
 </div>
 
@@ -25,15 +22,12 @@
 
 <br/>
 
-<table>
-  <tr>
-    <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;TECH STACK &amp; LANGUAGES&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-  </tr>
-</table>
+<!-- Tech Stack & Languages -->
+<a href="#tech-stack"><img src="./assets/tech-stack.svg" alt="Tech Stack & Languages" /></a>
 
-<br/>
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=c,cpp,rust,py,js,html,css&perline=7" alt="Tech Stack Icons" />
+<a href="#icons"><img src="https://skillicons.dev/icons?i=c,cpp,rust,py,js,html,css&perline=7" alt="Tech Stack Icons" /></a>
 
 <br/><br/>
 
@@ -41,54 +35,48 @@
   <tr>
     <td align="center" width="340">
       <b>⚙️ Systems &amp; Performance</b><br/><br/>
-      <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+      <a href="#c"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" /></a>
+      <a href="#cpp"><img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /></a>
+      <a href="#rust"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" /></a>
     </td>
     <td align="center" width="380">
       <b>🌐 Web &amp; Scripting</b><br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+      <a href="#python"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" /></a>
+      <a href="#javascript"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" /></a>
+      <a href="#html"><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /></a>
+      <a href="#css"><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /></a>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<table>
-  <tr>
-    <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;GITHUB ANALYTICS&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-  </tr>
-</table>
+<!-- GitHub Analytics -->
+<a href="#analytics"><img src="./assets/analytics.svg" alt="GitHub Analytics" /></a>
 
-<br/>
+<br/><br/>
 
 <p>
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunabusan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sunabusan's GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunabusan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+  <a href="#stats"><img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunabusan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sunabusan's GitHub Stats" /></a>
+  <a href="#top-langs"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunabusan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" /></a>
 </p>
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=Sunabusan&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8" alt="GitHub Streak" />
+  <a href="#streak"><img src="https://streak-stats.demolab.com?user=Sunabusan&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8" alt="GitHub Streak" /></a>
 </p>
 
 <details>
   <summary><b>📈 Contribution Activity Graph (Click to expand)</b></summary>
   <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunabusan&bg_color=0d1117&color=38bdf8&line=818cf8&point=f59e0b&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <a href="#activity"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunabusan&bg_color=0d1117&color=38bdf8&line=818cf8&point=f59e0b&area=true&hide_border=true" alt="Contribution Activity Graph" /></a>
 </details>
 
 <br/>
 
-<table>
-  <tr>
-    <th>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CONNECT WITH ME&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</th>
-  </tr>
-</table>
+<!-- Connect With Me -->
+<a href="#connect"><img src="./assets/connect.svg" alt="Connect With Me" /></a>
 
-<br/>
+<br/><br/>
 
 <p>
   <a href="https://t.me/sunabusan">
@@ -102,4 +90,4 @@
 </div>
 
 <!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=120&section=footer" alt="Footer Wave" />
+<a href="#footer"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:312e81,100:0f172a&height=120&section=footer" alt="Footer Wave" /></a>
