@@ -8,46 +8,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+fast+software+with+C%2C+C%2B%2B+%26+Rust;Crafting+modern+web+apps+with+JS%2C+HTML+%26+CSS;Automating+ideas+with+Python;Always+learning%2C+building+%26+shipping+code" alt="Typing SVG" />
 </a>
 
-<br/>
-
-<!-- Profile Metrics Badges -->
-<p>
-  <img src="https://komarev.com/ghpvc/?username=Sunabusan&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
-  <a href="https://github.com/Sunabusan?tab=followers">
-    <img src="https://img.shields.io/github/followers/Sunabusan?label=Followers&style=for-the-badge&color=6366f1&logo=github" alt="Followers" />
-  </a>
-  <a href="https://github.com/Sunabusan?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Sunabusan?label=Stars&style=for-the-badge&color=f59e0b&logo=github" alt="Stars" />
-  </a>
-</p>
-
 </div>
 
 ---
 
 ## ⚡ About Me
 
-```rust
-struct Developer<'a> {
-    handle: &'a str,
-    systems_stack: [&'a str; 3],
-    web_and_scripting: [&'a str; 4],
-    focus: [&'a str; 3],
-    mindset: &'a str,
-}
-
-const PROFILE: Developer = Developer {
-    handle: "Sunabusan",
-    systems_stack: ["C", "C++", "Rust"],
-    web_and_scripting: ["Python", "JavaScript", "HTML", "CSS"],
-    focus: ["Performance & Low-Level", "Modern Web", "Clean Architecture"],
-    mindset: "Learn deep, build fast, ship things that matter.",
-};
-```
-
-- 🔭 **Working across layers** — from low-level memory & performance (`C`, `C++`, `Rust`) to scripting & web interfaces (`Python`, `JavaScript`, `HTML`, `CSS`).
-- 🌱 **Always leveling up** — diving deeper into systems programming, algorithms, and full-stack engineering.
-- 🤝 **Open to collaborate** on interesting open-source tools, experiments, and ambitious ideas.
+- ⚡ **Developer** working across the stack — from low-level systems in **C / C++ / Rust** to web apps & automation in **Python / JavaScript / HTML / CSS**
+- 🛠️ Focused on **performance**, **clean code**, and building tools that actually get used
+- 🌱 Constantly exploring new tech, algorithms, and architecture patterns
+- 🤝 Open to collaborating on interesting open-source projects and bold ideas
 
 ---
 
