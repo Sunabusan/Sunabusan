@@ -5,7 +5,7 @@
 
 <!-- Dynamic Typing Animation -->
 <a href="https://github.com/Sunabusan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+fast+software+with+C%2C+C%2B%2B+%26+Rust;Crafting+modern+web+apps+with+JS%2C+HTML+%26+CSS;Automating+ideas+with+Python;Always+learning%2C+building+%26+shipping+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Backend+Developer;Building+scalable+applications;Designing+APIs+%26+databases;Turning+ideas+into+working+systems;Always+learning%2C+always+building" alt="Typing SVG" />
 </a>
 
 </div>
