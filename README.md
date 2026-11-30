@@ -57,17 +57,16 @@
 <br/><br/>
 
 <p>
-  <a href="#_stats"><img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunabusan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sunabusan's GitHub Stats" /></a>
-  <a href="#_top-langs"><img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunabusan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" /></a>
-</p>
-
-<p>
-  <a href="#_streak"><img src="https://streak-stats.demolab.com?user=Sunabusan&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8" alt="GitHub Streak" /></a>
+  <a href="#_stats"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Sunabusan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sunabusan's GitHub Stats" /></a>
+  <a href="#_top-langs"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sunabusan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" /></a>
 </p>
 
 <details>
-  <summary><b>📈 Contribution Activity Graph (Click to expand)</b></summary>
+  <summary><b>📈 More Activity &amp; Streak (Click to expand)</b></summary>
   <br/>
+  <p>
+    <a href="#_streak"><img src="https://streak-stats.demolab.com?user=Sunabusan&theme=tokyonight&hide_border=true&background=0d1117&stroke=1e293b&ring=38bdf8&fire=f59e0b&currStreakLabel=38bdf8" alt="GitHub Streak" /></a>
+  </p>
   <a href="#_activity"><img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunabusan&bg_color=0d1117&color=38bdf8&line=818cf8&point=f59e0b&area=true&hide_border=true" alt="Contribution Activity Graph" /></a>
 </details>
 
