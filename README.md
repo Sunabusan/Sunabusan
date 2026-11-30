@@ -8,24 +8,27 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Backend+Developer;Building+scalable+applications;Designing+APIs+%26+databases;Turning+ideas+into+working+systems;Always+learning%2C+always+building" alt="Typing SVG" />
 </a>
 
+<br/><br/>
+
+<!-- About Me -->
+<img src="./assets/about.svg" alt="About Me" />
+
 </div>
-
----
-
-## ⚡ About Me
 
 - ⚡ **Developer** working across the stack — from low-level systems in **C / C++ / Rust** to web apps & automation in **Python / JavaScript / HTML / CSS**
 - 🛠️ Focused on **performance**, **clean code**, and building tools that actually get used
 - 🌱 Constantly exploring new tech, algorithms, and architecture patterns
 - 🤝 Open to collaborating on interesting open-source projects and bold ideas
 
----
-
-## 🛠️ Tech Stack & Languages
-
 <div align="center">
 
-<!-- Visual Icon Bar -->
+<br/>
+
+<!-- Tech Stack & Languages -->
+<img src="./assets/tech-stack.svg" alt="Tech Stack & Languages" />
+
+<br/><br/>
+
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=c,cpp,rust,py,js,html,css&perline=7" alt="Tech Stack Icons" />
 </a>
@@ -50,13 +53,12 @@
   </tr>
 </table>
 
-</div>
+<br/>
 
----
+<!-- GitHub Analytics -->
+<img src="./assets/analytics.svg" alt="GitHub Analytics" />
 
-## 📊 GitHub Analytics
-
-<div align="center">
+<br/><br/>
 
 <p>
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=Sunabusan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=818cf8&text_color=e2e8f0" alt="Sunabusan's GitHub Stats" />
@@ -73,51 +75,21 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sunabusan&bg_color=0d1117&color=38bdf8&line=818cf8&point=f59e0b&area=true&hide_border=true" alt="Contribution Activity Graph" />
 </details>
 
-</div>
+<br/>
 
----
+<!-- Connect With Me -->
+<img src="./assets/connect.svg" alt="Connect With Me" />
 
-## 🚀 Featured Projects
+<br/><br/>
 
-<div align="center">
-
-<!-- Replace repo= with your best pinned repositories when ready -->
-<sub>✨ Pin your top repositories or showcase repo cards here!</sub>
-
-<!--
 <p>
-  <a href="https://github.com/Sunabusan/REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sunabusan&repo=REPO_1&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Featured Repo 1" />
+  <a href="https://t.me/sunabusan">
+    <img src="https://img.shields.io/badge/Telegram-%40sunabusan-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://github.com/Sunabusan/REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sunabusan&repo=REPO_2&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Featured Repo 2" />
+  <a href="https://github.com/Sunabusan">
+    <img src="https://img.shields.io/badge/GitHub-Sunabusan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
--->
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/Sunabusan">
-  <img src="https://img.shields.io/badge/GitHub-Sunabusan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<!-- Uncomment and fill in your links whenever you want:
-<a href="https://t.me/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
-</a>
-<a href="https://discord.com/users/YOUR_ID">
-  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-</a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
--->
 
 </div>
 
